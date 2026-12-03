@@ -137,6 +137,9 @@ echo ""
 TEMP_DIR=$(mktemp -d)
 trap "rm -rf $TEMP_DIR" EXIT
 
+# 2up 生成ヘルパー
+source "$(dirname "${BASH_SOURCE[0]}")/_2up.sh"
+
 PYTHON_HELPER="$TEMP_DIR/generate_typst.py"
 cat > "$PYTHON_HELPER" << 'PYTHON_EOF'
 import json
@@ -275,13 +278,11 @@ build_2up() {
 
   echo "  ${VARIANT_NAME} (2up) を生成中..."
 
-  if command -v pdfjam &> /dev/null; then
-    pdfjam --nup 2x1 --landscape --paper a4paper \
-           --outfile "$OUTPUT_DIR/$MODE.pdf" \
-           "$TEMP_DIR"/sheet-*.pdf 2>/dev/null
+  if make_2up "$TEMP_DIR" "$OUTPUT_DIR/$MODE.pdf"; then
     echo "    ✓ $OUTPUT_DIR/$MODE.pdf"
   else
-    echo "    ⚠ pdfjamが見つかりません。スキップします。"
+    echo "    ✗ 2up生成に失敗しました"
+    exit 1
   fi
 }
 

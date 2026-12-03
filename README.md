@@ -14,10 +14,8 @@
 
 ```bash
 # macOS (Homebrew)
-brew install typst
+brew install typst        # 0.14 以降（2up で PDF を image() として読み込むため）
 brew install ghostscript
-brew install --cask basictex
-sudo tlmgr install pdfjam
 
 # Python 3（標準搭載）
 python3 --version
