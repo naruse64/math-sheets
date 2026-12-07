@@ -81,7 +81,9 @@
 // 引き算の絵: a 個並べて、最後の b 個に斜線。
 // 5 個ずつ改行する（5 のまとまりで数えやすくするため）。
 // group を変えれば 6 個並びや 10 個並びにもできる。
-#let subtraction-picture(theme, a, b, size: 0.6cm, group: 5) = {
+// size を省略すると段数に応じて自動調整（3段まで 0.6cm、4段 = 16〜20 個は 0.46cm）
+#let subtraction-picture(theme, a, b, size: auto, group: 5) = {
+  let size = if size != auto { size } else if calc.ceil(a / group) <= 3 { 0.6cm } else { 0.46cm }
   let rows = ()
   let row = ()
   for i in range(a) {

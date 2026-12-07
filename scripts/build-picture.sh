@@ -5,7 +5,7 @@
 #   ./scripts/build-picture.sh problems/subtraction/minus2_intro_20.json
 #   ./scripts/build-picture.sh problems/subtraction/minus2_intro_20.json --theme fire --answer
 #
-# 現状は引き算（subtraction）のみ対応。絵は 5 個ずつ 3 段まで（被減数 15 以下）。
+# 現状は引き算（subtraction）のみ対応。絵は 5 個ずつ 4 段まで（被減数 20 以下。4 段の問題はアイコンを縮小）。
 
 set -e
 
@@ -54,8 +54,8 @@ if data["metadata"]["operation"] != "subtraction":
     sys.exit("エラー: 絵つきシートは現在 subtraction のみ対応です")
 probs = data["problems"]
 for p in probs:
-    if not (0 <= p["b"] <= p["a"] <= 15):
-        sys.exit(f"エラー: 範囲外の問題があります（0 ≤ b ≤ a ≤ 15）: {p}")
+    if not (0 <= p["b"] <= p["a"] <= 20):
+        sys.exit(f"エラー: 範囲外の問題があります（0 ≤ b ≤ a ≤ 20）: {p}")
 for i in range(0, len(probs), 10):
     path = f"{sheet_dir}/{mode}-{i // 10 + 1:02d}.typ"
     items = ", ".join(f'(a: {p["a"]}, b: {p["b"]})' for p in probs[i:i + 10])
