@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "operation": "subtraction",
+    "symbol": "-",
+    "created_at": "2026-12-04T00:25:35.219334",
+    "seed": 20261207,
+    "count": 20,
+    "ranges": {
+      "minuend": {
+        "min": 4,
+        "max": 13
+      },
+      "subtrahend": {
+        "min": 3,
+        "max": 3
+      }
+    },
+    "generation_mode": {
+      "first_serial": true,
+      "second_serial": false
+    },
+    "description": "引き算入門 −3：前半10問は差1〜10の順番、後半10問は同じ10問を重複なしシャッフル（答え0なし）"
+  },
+  "problems": [
+    {
+      "a": 4,
+      "b": 3,
+      "answer": 1
+    },
+    {
+      "a": 5,
+      "b": 3,
+      "answer": 2
+    },
+    {
+      "a": 6,
+      "b": 3,
+      "answer": 3
+    },
+    {
+      "a": 7,
+      "b": 3,
+      "answer": 4
+    },
+    {
+      "a": 8,
+      "b": 3,
+      "answer": 5
+    },
+    {
+      "a": 9,
+      "b": 3,
+      "answer": 6
+    },
+    {
+      "a": 10,
+      "b": 3,
+      "answer": 7
+    },
+    {
+      "a": 11,
+      "b": 3,
+      "answer": 8
+    },
+    {
+      "a": 12,
+      "b": 3,
+      "answer": 9
+    },
+    {
+      "a": 13,
+      "b": 3,
+      "answer": 10
+    },
+    {
+      "a": 7,
+      "b": 3,
+      "answer": 4
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "answer": 1
+    },
+    {
+      "a": 10,
+      "b": 3,
+      "answer": 7
+    },
+    {
+      "a": 8,
+      "b": 3,
+      "answer": 5
+    },
+    {
+      "a": 11,
+      "b": 3,
+      "answer": 8
+    },
+    {
+      "a": 9,
+      "b": 3,
+      "answer": 6
+    },
+    {
+      "a": 12,
+      "b": 3,
+      "answer": 9
+    },
+    {
+      "a": 13,
+      "b": 3,
+      "answer": 10
+    },
+    {
+      "a": 5,
+      "b": 3,
+      "answer": 2
+    },
+    {
+      "a": 6,
+      "b": 3,
+      "answer": 3
+    }
+  ]
+}
